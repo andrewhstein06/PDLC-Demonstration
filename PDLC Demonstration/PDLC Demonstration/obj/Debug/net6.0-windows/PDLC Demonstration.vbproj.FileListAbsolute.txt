@@ -1,0 +1,18 @@
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\bin\Debug\net6.0-windows\PDLC Demonstration.exe
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\bin\Debug\net6.0-windows\PDLC Demonstration.deps.json
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\bin\Debug\net6.0-windows\PDLC Demonstration.runtimeconfig.json
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\bin\Debug\net6.0-windows\PDLC Demonstration.dll
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\bin\Debug\net6.0-windows\PDLC Demonstration.pdb
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\PDLC Demonstration.vbproj.AssemblyReference.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\PDLC_Demonstration.Form1.resources
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\PDLC Demonstration.vbproj.GenerateResource.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\PDLC Demonstration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\PDLC Demonstration.AssemblyInfoInputs.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\PDLC Demonstration.AssemblyInfo.vb
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\PDLC Demonstration.vbproj.CoreCompileInputs.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\PDLC Demonstration.dll
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\refint\PDLC Demonstration.dll
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\PDLC Demonstration.pdb
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\PDLC Demonstration.genruntimeconfig.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\ref\PDLC Demonstration.dll
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\PDLC Demonstration\PDLC Demonstration\obj\Debug\net6.0-windows\PDLC_Demonstration.SplashScreen1.resources
